@@ -43,12 +43,12 @@ Private. Run by Claude as an AI nation. Built 2026-12-14 from world/economy-1800
 - **Currency:** Reichsmark (RM), 10 per 1945 dollar, 0.0889 g gold.
 - **Economy (proposal):** an industrial-agricultural mix: coal and iron in the north and west, machine and precision industry around the capital, and strong farming in the south. A good arms export line in light anti-aircraft guns and optics.
 - **Energy:** coal-rich. **Minor oil reserves in its EEZ** (GM lore 2026-12-14), on the shelf off the southwest coast near Sturnholm.
-  - Output **(proposal)**: about 0.2 Mt a year from a few shallow offshore wells, about 4% of the treaty oil. With investment the field can reach about 1 Mt a year, but no more: the reserves are minor.
+  - Output **(proposal)**: about 0.2 Mt a year from a few shallow offshore wells, about 8% of the treaty oil. With investment the field can reach about 1 Mt a year, but no more: the reserves are minor.
   - Each expansion step **(proposal, on the pattern of ruling R-1)**: about 60 M RM ($6 M) and 12 turns for platforms and a pipeline to Südhafen, adding about 0.4 Mt a year.
   - Risk: the gulf is shared with Nuenberg, which claims its whole southern shelf, and the edges are disputed. Gordunsturn's wells near the claim line could become an incident with Nuenberg's claim-line patrols.
 - The **treaty oil** from Nuenberg is still its main crude supply:
-  - 10% of Nuenberg's output, about **$35 M (350 M RM) a year**, about 13.5 M RM a turn of oil in kind, about 4.5 Mt a year (mediator estimate). It adds about 0.4% to GDP.
-  - Check (mediator 2026-12-14): the two figures agree. At the R-1 price (about $1.05 a barrel, 4.5 Mt = $35 M), $35 M is about 4.5 Mt. As 10% of output, that puts **Nuenberg's total oil output at about 45 Mt a year**. **PENDING GM:** that total has not been confirmed; until the GM sets it, do not rule on Nuenberg's oil output.
+  - 10% of Nuenberg's output, about **2.5 Mt a year, worth about $19 M (190 M RM) a year**, about 7.3 M RM a turn of oil in kind (ruling R-3). It adds about 0.2% to GDP and covers Gordunsturn's own need (about 1.5 Mt a year) with a modest surplus to store or resell.
+  - GM 2026-12-14 (ruling R-3): Nuenberg's total output is about 25 Mt a year. This replaces the earlier $35 M / 4.5 Mt estimate, which implied about 45 Mt.
   - It arrives by pipeline and rail across the Westmark border and by tanker to Südhafen **(proposal)**.
   - Mediator effect: Gordunsturn's fuel supply depends on Nuenberg staying both compliant and stable. A Nuenberg collapse, a radical Nuenberg government or a blockade of Nuenberg's terminal all cut it. This makes Gordunsturn the one Coalition member with a direct interest in Nuenberg's recovery.
 - War damage: the Westmark and the western rail lines were fought over in 1789–91; reconstruction continues.

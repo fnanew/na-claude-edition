@@ -72,6 +72,7 @@ About 40% of the pre-war fleet by tonnage. Mediator default; the GM can change t
 
 ### Southern oil fields
 - Shallow offshore fields on the shelf south of the Nuenberg coast, worked from wooden and steel platforms and a pipeline to the oil terminal. They supply the oil behind the Deutschemark.
+- Output (GM 2026-12-14, ruling R-3): about 25 Mt a year (about 500,000 barrels a day), worth about $190 M a year at the R-1 price; 10% (about 2.5 Mt) goes to Gordunsturn as treaty oil.
 - Claims: Nuenberg claims the whole shelf. Neighbours (Koingrad's southern sea, and any nation with a coast on that sea) dispute the edges. The fleet patrols the claim line, so any drilling or fishing by another nation inside it risks an incident.
 
 ### Mediator effects

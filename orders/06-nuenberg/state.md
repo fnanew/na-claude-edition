@@ -29,7 +29,8 @@ Private. Run by Claude as an AI nation. Built 2026-12-13 from world/nations/06-n
 | Civil | 7.0 bn ℳ | **270 M ℳ** |
 
 - Currency: Deutschemark (ℳ), 0.30 g gold or 1/3 barrel of state crude; about 2.96 ℳ per 1945 USD. Reserve about 60% gold, 40% oil.
-- Treaty oil: 10% of output goes to Gordunsturn in kind, about $35 M (≈104 M ℳ) a year, ≈4 M ℳ a turn. This leaves less oil behind the Deutschemark.
+- Oil output (GM 2026-12-14, ruling R-3): about 25 Mt a year (about 180 M barrels, about $190 M at the R-1 price).
+- Treaty oil: 10% of output goes to Gordunsturn in kind, about 2.5 Mt, worth about $19 M (≈56 M ℳ) a year, ≈2.2 M ℳ a turn. This leaves less oil behind the Deutschemark.
 - Oil: southern offshore fields on the shelf, platforms, pipeline and the oil terminal. They back the currency and fuel the fleet. Losing them, a blockade of the terminal or an oil-price crash forces devaluation.
 - Lost by treaty: all industry in Koingrad and Polania; experimental aircraft and aviation technology; economic zones in Koingrad and Polania.
 - Old ties: past dependence on the Altennitz Krone; the Nuenberg-Altennitz Line (shipping company jointly owned with Altennitz interests) and lingering resentment of Altennitz after the 1750s collapse.

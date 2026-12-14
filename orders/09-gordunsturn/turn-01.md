@@ -33,7 +33,7 @@ Tax stays at 25%.
 | **Total** | **769** | |
 
 ## 2. Oil and energy
-1. **Treaty oil:** receive Nuenberg's 10% share (about 4.5 Mt a year, about 13.5 M RM of oil a turn) under the treaty. The Economy Ministry measures every delivery and keeps a public record, so any shortfall is visible to the Coalition.
+1. **Treaty oil:** receive Nuenberg's 10% share (about 2.5 Mt a year, about 7.3 M RM of oil a turn; ruling R-3) under the treaty. The Economy Ministry measures every delivery and keeps a public record, so any shortfall is visible to the Coalition.
 2. **Strategic reserve:** build tank farms at Südhafen and near Gordenstadt (11 M RM a turn). Aim: raise the reserve from about 6 turns of peacetime use to 12 turns, over about 20 turns. 10% of each treaty delivery goes into the reserve.
 3. **EEZ oil field (GM lore: minor reserves):** keep the existing wells (about 0.2 Mt a year) producing. Start one expansion step: new platforms on Gordunsturn's side of the gulf and a pipeline to Südhafen, about 60 M RM over 12 turns (5 M RM a turn), adding about 0.4 Mt a year. A further 1 M RM a turn pays for a seabed survey to map the field's limits. All new wells stay well inside Gordunsturn's side of the gulf, clear of Nuenberg's claim line. The navy's S-boats and minesweepers patrol the field. The coal-to-oil plant is deferred: the offshore field gives more fuel for the money.
 4. **Second supplier:** see the Bomblandia talks (5.3).

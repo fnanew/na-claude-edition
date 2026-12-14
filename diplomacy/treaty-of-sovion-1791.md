@@ -33,11 +33,11 @@ Text from the GM, recorded 2026-12-13. Signatories: the Coalition (Union of Sovi
 ## Effects on starting positions (mediator)
 | Nation | Effect |
 |---|---|
-| Nuenberg | The fleet listed in nations/06-nuenberg.md is the 60% it kept (revised). The atomic ban means any restart of its programme breaks the treaty and is a casus belli for the Coalition. It owes 10% of its oil to Gordunsturn: about 0.3% of GDP, and less oil behind the Deutschemark. It has lost its Koingrad and Polania industry and its experimental aircraft. Strong grievance, which feeds the extremist parties. |
+| Nuenberg | The fleet listed in nations/06-nuenberg.md is the 60% it kept (revised). The atomic ban means any restart of its programme breaks the treaty and is a casus belli for the Coalition. It owes 10% of its oil to Gordunsturn (about 2.5 Mt a year, ruling R-3): about 0.2% of GDP, and less oil behind the Deutschemark. It has lost its Koingrad and Polania industry and its experimental aircraft. Strong grievance, which feeds the extremist parties. |
 | Bomblandia | Gives Nuenberg the islands south of Koingrad in exchange for the colony. Receives most of the transferred ships (see the transfer table in the Nuenberg file) and the Arabian Colony. This partly rebuilds the navy that Belka halved. Its starting navy should include the ex-Nuenberg ships. |
 | Union of Sovion | Receives its share of the ships. This matches Sovion's navy record: the 2 Zeppenwolf-class battleships (ex-Germanian, 1916) in its reserve fleet are read as its treaty share. Gains Lower Polania and its industry (Zbrojeniowa plant, Krakycow) and naval rights in the Arabian Colony. |
 | Alteran | Receives a share of the ships and naval rights in the Arabian Colony. |
-| Gordunsturn | Receives a share of the ships and 10% of Nuenberg's oil, about $35 M a year (mediator estimate), which adds about 0.4% to its GDP. |
+| Gordunsturn | Receives a share of the ships and 10% of Nuenberg's oil, about 2.5 Mt worth about $19 M a year (ruling R-3), which adds about 0.2% to its GDP. |
 | Koingrad | Independence and reunification, plus all former Nuenberg industry on its soil. This matches its G-1 seizures and the industry map. Koingrad was not a Coalition member, so it has no direct share of the experimental aircraft. Its jets come from the Nuenberg scientists and engineers it captured, which the records already show. |
 | Coalition | Nuenberg's experimental aviation technology explains why the Coalition powers have early jets in 1800. Sovion's SAI jet programme starts from these captured designs. |
 | Asgaard PMC | Holds the New World Colony, a base outside Stonksland (see npc-belka-Asgaard-PMC.md). |
