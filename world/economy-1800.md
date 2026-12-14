@@ -11,7 +11,7 @@ Set by the mediator on 2026-12-12. GDP comes from population × output per head 
 | # | Nation | Currency | Rate | Gold per unit | Basis |
 |---|---|---|---|---|---|
 | 1 | Bomblandia | Yen (¥) | 15.00 per $ | 0.0592 g | Japanese yen, 1945 occupation rate 15/$ |
-| 2 | Union of Sovion | Bola (Bola) | 3.55 per $ | 0.2500 g | Player-set: 0.25 g gold |
+| 2 | Union of Sovion | Bola (Bola) | 5.30 per $ | 0.2120 g | Player-set 2026-12-13: 1945 Ruble rate, 5.30/$ (was 0.25 g) |
 | 3 | Alteran | Franc (F) | 119.10 per $ | 0.0075 g | French franc, Dec 1945 rate 119.1/$ |
 | 4 | Bellarus | Dinar (din) | 50.00 per $ | 0.0178 g | Yugoslav dinar, 1945 rate 50/$ |
 | 5 | Koingrad | Rola (Rola) | 4.44 per $ | 0.2000 g | Player-set: 0.20 g gold |
@@ -38,7 +38,7 @@ US dollars (1945) are the standard unit for comparing nations (GM rule, 2026-12-
 | # | Nation | Pop (M) | GDP (USD) | GDP (own) | Tax | Yearly budget (USD) | Yearly budget (own) | Per turn (USD) | Per turn (own) | Defence share per turn (USD) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Bomblandia | 30 | **$9.0 bn** | 135 bn ¥ | 25% | **$2.2 bn** | 33.8 bn ¥ | **$86.5 M** | 1.3 bn ¥ | 35% ≈ $30.3 M |
-| 2 | Sovion | 70 | **$24.5 bn** | 87.1 bn Bola | 35% | **$8.6 bn** | 30.5 bn Bola | **$330 M** | 1.2 bn Bola | 35% ≈ $115 M |
+| 2 | Sovion | 70 | **$24.5 bn** | 129.9 bn Bola | 35% | **$8.6 bn** | 45.4 bn Bola | **$330 M** | 1,748 M Bola | 35% ≈ $115 M |
 | 3 | Alteran | 30 | **$15.0 bn** | 1.8 tn F | 25% | **$3.8 bn** | 447 bn F | **$144 M** | 17.2 bn F | 25% ≈ $36.1 M |
 | 4 | Bellarus | 9 | **$2.0 bn** | 99.0 bn din | 20% | **$396 M** | 19.8 bn din | **$15.2 M** | 762 M din | 25% ≈ $3.8 M |
 | 5 | Koingrad | 12 | **$4.8 bn** | 21.3 bn Rola | 35% | **$1.7 bn** | 7.5 bn Rola | **$64.6 M** | 287 M Rola | 30% ≈ $19.4 M |
@@ -56,6 +56,6 @@ US dollars (1945) are the standard unit for comparing nations (GM rule, 2026-12-
 | 17 | Altennitz | 60 | **$60.0 bn** | 60.0 bn $ | 25% | **$15.0 bn** | 15.0 bn $ | **$577 M** | 577 M $ | 25% ≈ $144 M |
 
 ## Scale checks
-- Koingrad: current army upkeep (about 5.5 M Rolas a turn) is about 6% of its suggested defence share, which leaves wide room for the Air Force, Navy, procurement and research. A Rügen Guard destroyer (40 M Rolas) costs about half of one turn's defence share, spread over 45 turns.
+- Koingrad: current army upkeep (about 9.0 M Rolas a turn for the 1800 OOB's formations) is about 10% of its suggested defence share, which leaves wide room for the Air Force, Navy, procurement and research. A Rügen Guard destroyer (40 M Rolas) costs about half of one turn's defence share, spread over 45 turns.
 - Sovion: a Morávka carrier (476 M Bolas over 80 turns) costs about 6 M Bolas a turn, which is affordable. The earlier warning about Sovion's capital ships was too strong at these GDP levels. Sovion has slipways for two carriers at once, so both carriers can be built together; steel and skilled labour are the remaining limits.
 - Nuenberg: the Vaterland liner (100 M ℳ) is about a quarter of one turn's total budget.
