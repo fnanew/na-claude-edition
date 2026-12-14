@@ -48,6 +48,7 @@ Private. Run by Claude as an AI nation. Built 2026-12-14 from world/economy-1800
   - Risk: the gulf is shared with Nuenberg, which claims its whole southern shelf, and the edges are disputed. Gordunsturn's wells near the claim line could become an incident with Nuenberg's claim-line patrols.
 - The **treaty oil** from Nuenberg is still its main crude supply:
   - 10% of Nuenberg's output, about **$35 M (350 M RM) a year**, about 13.5 M RM a turn of oil in kind, about 4.5 Mt a year (mediator estimate). It adds about 0.4% to GDP.
+  - Check (mediator 2026-12-14): the two figures agree. At the R-1 price (about $1.05 a barrel, 4.5 Mt = $35 M), $35 M is about 4.5 Mt. As 10% of output, that puts **Nuenberg's total oil output at about 45 Mt a year**. **PENDING GM:** that total has not been confirmed; until the GM sets it, do not rule on Nuenberg's oil output.
   - It arrives by pipeline and rail across the Westmark border and by tanker to Südhafen **(proposal)**.
   - Mediator effect: Gordunsturn's fuel supply depends on Nuenberg staying both compliant and stable. A Nuenberg collapse, a radical Nuenberg government or a blockade of Nuenberg's terminal all cut it. This makes Gordunsturn the one Coalition member with a direct interest in Nuenberg's recovery.
 - War damage: the Westmark and the western rail lines were fought over in 1789–91; reconstruction continues.
