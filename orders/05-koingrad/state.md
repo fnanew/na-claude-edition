@@ -80,6 +80,7 @@ PRIVATE between Koingrad's player and the mediator. Updated after each turn.
 - Naming note: "AA" for the militia is easily confused with anti-air. Reports call it the Arbetarklassens Armé or "the Workers' Army".
 
 ## Army (05-koingrad-OOB-army-1800.md, player 2026-12-13, accepted with changes)
+- **This is the current Army.** The earlier layout (I and II Infantry Corps, I Tank Corps, Mountaineer Brigade; 05-koingrad-OOB-army-1945.md) is SUPERSEDED (mediator 2026-12-14). Old names in the Stonksland Shield exercise record refer to that earlier layout. Bases: map/deployment-1800.md.
 - About 78,900 men: 5th Guards Infantry Corps (Solna, southern Nuenberg border), 3rd Infantry Corps (Køge, northern Nuenberg border), 4th Tank Division (Koingrad, eastern shore reserve), 2nd Specialized Infantry Corps (Kalinenberg, Sovion border), 1st Infantry Corps (City Rügen, southern coast, incl. the 12,150 Isle Rügen Garrison).
 - 10 Infantry, 2 Mountain Rifle, 7 Tank, 3 Separate Air Support (each with a J23FB squadron), 3 Logistics (3rd, 4th, 12th) brigades.
 - Tanks: 930 in brigades (200 Mk KN with 1st Guards Tank Bde and 4th Tank Div), about 970 in depot.
