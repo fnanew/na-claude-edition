@@ -58,7 +58,23 @@ Peacetime strength about **45,000** on full-time duty: 12,000 professional cadre
 | Marines | 1 marine battalion (~800), port and terminal security | Havrebourg |
 | Coastal artillery | Havrebourg (4 × 210 mm, 8 × 150 mm), Nordhaven (4 × 150 mm), Kesselmünde (4 × 150 mm); controlled minefields at each port | |
 
-- No battleships and no carriers. The navy's task is to guard the ports and coastal shipping, enforce neutrality in Frankish waters and make a blockade costly.
+### Reserve fleet (GM, 2026-12-14; list is a mediator proposal)
+The Franks greatly expanded their fleet in the 1st Stonksland War (1762–1767), fighting on Sovion's side. The survivors of that build-up, now about 35 years old, are laid up in reserve with skeleton crews. First World War technology: coal-and-oil boilers, no radar, little AA.
+
+| Ships | Class | Built | Condition | Base |
+|---|---|---|---|---|
+| 2 battleships: *Eidgenossenschaft*, *Bundesrat* | Helvetia class dreadnought (Iron Duke-style), 25,000 t, 10 × 305 mm, 21 kn | 1762–1764 | Laid up; guns and armour sound, machinery worn | Kesselmünde |
+| 4 scout cruisers | Wächter class (C-class-style), 4,200 t, 4 × 150 mm, 28 kn | 1763–1765 | Laid up; 2 fit to reactivate, 2 stripped for spares | Nordhaven |
+| 14 torpedo-boat destroyers | Pfeil class (V-class-style), 1,100 t, 4 × 102 mm, 4 torpedo tubes, 32 kn | 1763–1766 | 8 laid up in fair condition; 6 hulks | Nordhaven, Kesselmünde |
+| 6 coastal submarines | U-Küste class (UB III-style), 550 t | 1764–1766 | Laid up; batteries removed | Kesselmünde |
+| 4 minelayers, 10 old minesweepers | Converted and wartime-built | 1762–1767 | Laid up | Nordhaven |
+
+- **Reactivation (proposal):** battleship about 10 turns and 8 M FF each; scout cruiser about 6 turns and 3 M FF; destroyer about 4 turns and 1 M FF; submarine about 4 turns and 0.8 M FF. Crews come from the naval militia reserve. Reactivated ships have 1945 AA and radar only if refitted as well.
+- **Upkeep in reserve:** about 1.5 M FF a year for the whole reserve fleet (proposal).
+- **Uses:** the battleships' 305 mm guns are the heaviest naval guns in the Frankish Republic, useful as floating coastal batteries for Havrebourg. The older hulls are also scrap steel or sale goods. In a fleet action against a 1945 navy they would not survive air attack.
+- Counts in "No battleships" below refer to the active fleet.
+
+- No battleships and no carriers in the active fleet. The navy's task is to guard the ports and coastal shipping, enforce neutrality in Frankish waters and make a blockade costly.
 - AA is 1943 standard (Oerlikon 20 mm and 34 mm). Surface radar on *Republik* and 2 destroyers only.
 
 ## Air Force (Troupes d'aviation / Flugwaffe), ~11,000

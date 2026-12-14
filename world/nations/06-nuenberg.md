@@ -5,9 +5,13 @@ Recorded 2026-12-12 from the GM.
 - Modelled on Imperial Prussia / Imperial Germany of the early 1900s, as an alternate history where the empire survived into the 1930s (lore 1780s): monarchy, a parliament, a strong officer corps and an industrial base.
 - Defeated in the 2nd Stonksland War (1789–1791). The coalition (Sovion, Bomblandia, Alteran, Gordunsturn) struck on Nuenberg Election Day, 5/20/1789. Its reactors were captured and destroyed, and some of its atomic scientists now work in Koingrad.
 - Since the defeat, more extreme ideologies are gaining seats in its parliament.
+- Since 1767 a constitutional monarchy (called the "Republic"), replacing the absolute Empire (GM, 2026-12-14). The Kaiser remains, but extremists (socialists, nationalists, libertarians and liberals, united by a dislike of any monarchy) want him gone, and his position relies on military support (GM, 2026-12-14).
+- Capital (GM, 2026-12-14): the city of Nuenberg. Its 1790–91 civilian militias are the Landsturm.
+- Fought multiple wars against Koingrad and annexed it in the 1740s (GM, 2026-12-14).
+- Fought Sovion and the Franks in the 1st Stonksland War (1762–1767) as the Germanian Empire, its union with Koingrad by royal marriage. It invaded independent Polania, fought a long trench war in the mountains, and kept Polania after the war (GM, 2026-12-14).
 
 ## Currency
-- Nuenberg used the Altennitz Krone until the market collapse of the 1920s-era (lore 1770s).
+- Nuenberg used the Altennitz Krone until the Altennitz stock market and the Krone collapsed in the 1750s (GM, 2026-12-14).
 - It then created its own Deutschemark, backed by gold and oil.
 
 ### Deutschemark (ℳ) peg, set by the mediator
@@ -20,7 +24,7 @@ Recorded 2026-12-12 from the GM.
 - Revanchism: the extremist rise makes Nuenberg the likeliest nation to rearm against treaty limits, and to target Koingrad (lost scientists, the shared border) and the war coalition. Each turn of unrest or electoral gains raises the chance of a radical government.
 - Treaty oil: 10% of Nuenberg's oil goes to Gordunsturn under the Treaty of Sovion, which leaves less oil behind the Deutschemark.
 - Oil backing: the Deutschemark is only as strong as Nuenberg's oil output and exports. Losing oil fields, a blockade, or an oil-price drop weakens it faster than a pure gold currency. Oil is also a strategic asset for its own vehicles and aircraft.
-- Krone legacy: past dependence on Altennitz's currency means old financial ties and lingering resentment toward Altennitz after the 1920s collapse.
+- Krone legacy: past dependence on Altennitz's currency means old financial ties and lingering resentment toward Altennitz after the 1750s collapse.
 - Atomic: Nuenberg's programme is set back badly, and the Treaty of Sovion bans atomic weapons work. Any restart needs new reactors and replacement scientists, and if discovered it is a casus belli for the Coalition.
 - Deutschemark value: see the peg above.
 

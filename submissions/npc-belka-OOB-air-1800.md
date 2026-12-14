@@ -3,7 +3,7 @@
 Drafted 2026-12-14 by Claude for Belka (off-map AI nation); cut back the same day after the GM's lore. Types in npc-belka-E1-aircraft.md. Figures are Claude's; the mediator may revise them. The RBAF is an independent service, as the RAF was, and the most prestigious in Belka.
 
 ## Background
-- In the 2nd Stonksland War the RBAF's **Strike Wings** (Harrow torpedo fighters and Wraith rocket and cannon fighters, escorted by Rangers) and Bomber Command's Atlas heavy bombers with Earthshaker bombs destroyed about half of the Bomblandian navy. The lesson everyone drew: ships without air cover die.
+- In the New World Expedition, before the 2nd Stonksland War, the RBAF's **Strike Wings** (Harrow torpedo fighters and Wraith rocket and cannon fighters, escorted by Rangers) and Bomber Command's Atlas heavy bombers with Earthshaker bombs destroyed about half of the Bomblandian navy. The lesson everyone drew: ships without air cover die.
 - After the war no major power wanted to intervene in the New World (GM, 2026-12-14), so Belka sold large numbers of piston fighters, strike aircraft and transports abroad. Aircraft on the Crown list (jets, the Atlas, night fighters) were not sold: the surplus Atlases are stored.
 - The RBAF stays the strongest of Belka's services and the core of its deterrence.
 

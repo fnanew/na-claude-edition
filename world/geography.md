@@ -60,7 +60,7 @@ Mediator effects:
 | 4 | Bellarus | 63,000 | 2.2% | 143 |
 | 5 | Koingrad | 108,000 | 3.7% | 111 |
 | 6 | Nuenberg | 174,000 | 6.0% | 144 |
-| 7 | Asvanii Republic | 61,000 | 2.1% | 98 |
+| 7 | Asvanii Republic (Asvanii State) | 61,000 | 2.1% | 98 |
 | 8 | Frankish Republic | 322,000 | 11.1% | 56 |
 | 9 | Gordunsturn | 163,000 | 5.6% | 98 |
 | 10 | Hauswitz | 42,000 | 1.4% | 71 |

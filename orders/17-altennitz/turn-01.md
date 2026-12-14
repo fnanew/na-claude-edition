@@ -80,9 +80,9 @@ Outcomes with AI nations are for the mediator to resolve.
 1. **Real-world counterpart.** The files never say. Claude assumed the **United States** (dollar, largest economy, the bomb). The name "Altennitz" and the old "Altennitz Krone" sound Germanic; if the GM had a German or Austrian counterpart in mind, the government and equipment need redoing.
 2. ~~Where is the homeland?~~ **Answered (GM, 2026-12-14):** its own continent to the northwest. Claude proposed about 2,000 km from Kessel Island; the GM may set the distance.
 3. **What did Altennitz do in the 2nd Stonksland War?** Claude proposed neutrality and cash-and-carry trade.
-4. **The bomb:** when was it first tested, has it ever been used, and how big is the stockpile? Claude proposed a 1795 test, never used, 6 bombs, and about 1 more every 4 turns.
+4. **The bomb:** GM, 2026-12-14: everyone knows Altennitz has it, and nobody knows how many. The stockpile stays secret. Claude's proposal stands: a 1795 test, never used, 6 bombs, and about 1 more every 4 turns.
 5. **The islands:** names (Fairhaven, Linden Keys, Northgate, Dreyer, Kessel are proposals), how Altennitz got them, and whether the Frankish Republic or anyone else disputes them.
 6. ~~Belka~~ **Answered (GM, 2026-12-14):** Belka is in the New World, hostile to Alteran and Bomblandia, and selling off its military surplus. Claude reads Altennitz and Belka as distant, correct trade rivals.
 7. **Koingrad's Altennitz-pattern kit.** The register shows Koingrad building Douglas R4D-8 transports, Sikorsky-type helicopters, SCR-584-type radars and Ford GPW jeeps, which are all US designs. Were these bought or licensed from Altennitz, copied, or obtained some other way? This changes Altennitz's relations with Koingrad.
-8. **The Great Crash and the Krone:** Claude dated the collapse to 1771 and read it as Altennitz's crash spreading abroad. The GM may want a different story.
+8. ~~The Great Crash and the Krone~~ **Answered (GM, 2026-12-14):** Altennitz dominated Stonksland until its stock market and the Krone collapsed in the 1750s.
 9. **Names** of the President, cabinet, senators, admirals and ships are all proposals.

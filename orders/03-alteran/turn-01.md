@@ -79,7 +79,7 @@ All moves are open and lawful. Outcomes with AI nations are for the mediator to 
 2. **Gordunsturn (Coalition):** propose Coalition consultations on Nuenberg's compliance with the treaty (atomic ban, oil deliveries). Trade talks.
 3. **Frankish Republic:** a river-navigation and border commission on the river border; ask Frankish banks about a franc stabilisation loan.
 4. **Bellarus:** a trade and rail agreement; a border commission.
-5. **Asvanii Republic:** open trade talks and a consular agreement covering the Alteran-speaking population. No recognition of the borders beyond the current de facto position. Valcourt will attack any concession, so this is low-key.
+5. **Asvanii Republic:** open trade talks and a consular agreement covering the Alteran-speaking population. Alteran recognised the Asvanii Republic in the 1796 ceasefire (GM); the talks do not reopen its borders. Valcourt will attack any concession, so this is low-key.
 6. **Nuenberg:** correct relations. Buy crude for the strategic stocks at the peg price. The ambassador reminds Nuenberg, politely, that Alteran expects full treaty compliance.
 7. **Altennitz, Everest and New Wetlands, Winchester:** trade missions; ask Altennitz about reconstruction credit and the purchase of centimetric radar sets.
 8. **Union of Sovion (player nation):** no approach this turn (GM decision, 2026-12-14). Ambassadors keep correct relations. The Sorboyan question is handled through border security and intelligence work only.

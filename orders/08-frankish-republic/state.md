@@ -63,12 +63,14 @@ Full order of battle: submissions/08-frankish-OOB-1800.md. Equipment: submission
 
 - **Army (militia):** about 45,000 on full-time duty (professional cadre, border guards, fortress guards and recruits in training). **About 450,000 when mobilised within 48 hours**: 4 army corps, 10 infantry divisions, 3 mountain brigades, 2 light (mechanised) brigades, border and fortress brigades. Few tanks: 90 Pz 45 medium, 60 Pz 39 light, 150 Pz Jg 44 tank destroyers.
 - **Navy:** about 12,000. 1 light cruiser, 2 flotilla cruisers, 8 destroyers, 6 escorts, 10 submarines (2 with snorkels), minelayers, minesweepers, motor torpedo boats, coastal artillery.
+- **Reserve fleet (GM, 2026-12-14; list proposed):** survivors of the 1st-war build-up, laid up since 1767: 2 Helvetia-class dreadnoughts (10 × 305 mm), 4 scout cruisers, 14 old destroyers (8 usable), 6 coastal submarines, minelayers and sweepers. Reactivation costs and times are in the OOB.
 - **Air Force:** about 11,000 (half militia pilots and ground crew). About 400 aircraft: D-3801 and D-3802 piston fighters, C-36 attack aircraft, flying boats, trainers. **No jets, no bombers.** Only 3 metric early-warning radars.
 - **Mobilisation cost (mediator note, proposal):** full mobilisation roughly triples army upkeep and takes 10% of the workforce out of the economy; GDP falls about 1% per turn mobilised.
 
 Edges: a large, well-trained militia, defensive depth and the Réduit, good anti-aircraft guns, strong finances and gold. Weaknesses: no jets, weak radar, few tanks, a small navy, imported fuel, and docks the DPF can close.
 
 ## 5. Treaty of Sovion and the war
+- **The 1st Stonksland War, 1762–1767 (GM, 2026-12-14):** the Franks fought as **allies of Sovion only** (never Coalition members), helping on the **naval front** against the Germanian Empire (Nuenberg and Koingrad), and **greatly expanded their fleet** during the war. **Proposal:** the war cost them without gaining Polania's freedom, which is the root of the Republic's armed neutrality since. After 1767 the wartime fleet was laid up in reserve, where most of it still is (GM); the active navy in 1800 is small and modern. Nuenberg remembers the Franks as a former enemy.
 - **Not a belligerent and not a signatory (proposal).** The Republic stayed neutral in the 2nd Stonksland War and the Decolonization War. It traded with both sides, interned crashed aircrews of both sides, and hosted the prisoner-of-war exchanges.
 - It has no rights or duties under the treaty, but it gains from it: the atomic ban on Nuenberg and the Coalition's balance keep the continent quiet.
 
@@ -98,9 +100,9 @@ Not known (do not act on it): anything in Sovion's or Koingrad's private orders,
 1. **Counterpart:** is Switzerland (with a Dutch-style navy) right, or did the GM intend France, Belgium or another country? Alteran already uses the French model.
 2. **Place names:** Aarenbourg, Havrebourg, Nordhaven, Kesselmünde and the Hochland are placeholders.
 3. **Nuenberg's oil route:** how does Nuenberg's oil reach the Frankish ports? Frankia borders neither Nuenberg nor its sea directly. Assumed: tankers round the south coast, plus rail through Gordunsturn; the ports then re-export east.
-4. **War record:** was the Republic neutral in 1789–91 (assumed), and is there history with Alteran over the river border?
+4. **War record:** fought on Sovion's side in 1762–1767 (GM). Was the Republic neutral in 1789–91 (assumed)? The wartime fleet survives in reserve (GM, 2026-12-14; see the OOB). and is there history with Alteran over the river border?
 5. **Oil and coal:** assumed none of either.
-6. **Asvanii Republic:** has the Frankish Republic recognised it? Assumed yes, de facto, since 1794.
+6. **Asvanii Republic:** has the Frankish Republic recognised it? Assumed yes, since Alteran's own recognition in the 1796 ceasefire (GM).
 7. **The DPF's strength:** 16 of 200 seats and 45,000 union members are proposals.
 8. **Altennitz islands off the coast:** are they naval bases, and what are relations like? Assumed friendly trade partners with a naval presence.
 

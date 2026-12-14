@@ -1,6 +1,6 @@
 # Altennitz: Form E-1, atomic weapons
 
-Ruled 2026-12-14 by Claude for Altennitz (AI nation), modelled on the United States atomic programme of 1945–46. The mediator may revise any figure. **The size of the stockpile is secret**; it is held in Altennitz's private state file, not here.
+Ruled 2026-12-14 by Claude for Altennitz (AI nation), modelled on the United States atomic programme of 1945–46. The mediator may revise any figure. **The size of the stockpile is secret** (GM, 2026-12-14: everyone knows Altennitz has the bomb; nobody knows how many); it is held in Altennitz's private state file, not here.
 
 ## In service
 | Design | Real-world pattern | Yield | Weight | Notes |

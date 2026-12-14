@@ -1,8 +1,12 @@
-# Treaty of Sovion (1791): the end of the 2nd Stonksland War
+# 2nd Treaty of Sovion (1791): the end of the 2nd Stonksland War
+
+*Named the 2nd Treaty of Sovion by the GM, 2026-12-14. The 1st Treaty of Sovion (20 July 1767) ended the 1st Stonksland War; see world/history.md.*
 Text from the GM, recorded 2026-12-13. Signatories: the Coalition (Union of Sovion, Bomblandia, Alteran, Gordunsturn) and the Nuenberg Republic. The text spells it "Neuenberg"/"Nuremberg"; the records keep "Nuenberg".
 
 ## Section 1: Territorial concessions
 **Konigrad.** Background: under the Chersovalkan Empire, Konigrad was partitioned. Most of it was occupied by Nuenberg; the north, run by a Teeist religious sect, became a Chersovalkan protectorate and was later annexed. Terms:
+
+*Mediator note (GM, 2026-12-14): the Chervolkan Empire fell in the 1730s. Where this text calls northern Konigrad a "Chersovalkan protectorate", that means a protectorate of Sovion, its successor. For the Germanian Empire, the 1st Stonksland War (1762–1767), after which Germania kept Polania, see world/history.md.*
 - A free Konigradian state is restored, independent of Nuenberg, as it was before Nuenberg's illegal conquest in 1783.
 - A referendum is held in the Konigradian SFR on joining it. (Result: reunification, 74% yes / 8% no / 18% abstain; see history.md.)
 - Coalition members ensure a safe transition and reconstruction.

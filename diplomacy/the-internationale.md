@@ -7,7 +7,7 @@ Recorded 2026-12-14 from the GM. An international organisation of communist and 
 **Member parties:**
 | Party | Country | Mediator reading |
 |---|---|---|
-| Communist Party of Arcadia | Aradic (Arcadia) (16) | Arcadia is Aradic (GM, 2026-12-14). A party in the mostly off-map northern nation. |
+| Communist Party of Arcadia | Aradic (Arcadia) (16) | Arcadia is Aradic (GM, 2026-12-14). A party in the mostly off-map northern nation, which is modelled on Alaska (GM, 2026-12-14). |
 | Communist Party of Nuenberg | Nuenberg | Opposition party in Nuenberg's parliament, competing with the rising extremists. |
 | Farmers-Workers Party of Bomblandia | Bomblandia | A party in a coalition ally of Sovion. |
 | Gordunsturn Democratic-Socialists | Gordunsturn | Moderate left; another coalition ally. |

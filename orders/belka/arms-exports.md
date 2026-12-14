@@ -55,10 +55,13 @@ Private. Run by Claude for Belka (AI nation), 2026-12-14. Prices are in 1945 US 
 | Customer | Status | Next step |
 |---|---|---|
 | **Koingrad** (player) | Biggest customer since 1791: about 2,000 T-45s (≈ $126 M), the Me-11 licence and its royalties, ammunition. Tank orders now ending | Offer sent Turn 1 (diplomacy/belka-koingrad-trade-offer-1800.md); awaiting reply |
+| **Jingapore** (New World) | **Large buyer** (GM, 2026-12-14). Belka's closest partner; fought beside it against Bomblandia | Keep it supplied; it gets the best terms short of the Crown list (proposal) |
+| **Knauistan** (New World) | **Large buyer** (GM, 2026-12-14). Germanic dictatorship with a defensive army | Keep selling; no jets or Crown-list items (proposal) |
 | **Sovion** (player) | Never a customer | Offer held back on Turn 1 by GM decision; reconsider later |
 | **Nuenberg** (AI) | Opening relations (its Turn 1 approach) | Oil for machine tools; Griffon-pattern piston engines; AA-94 batteries. No jets |
 | **Asgaard PMC** | Supplied with small arms and Rotor-1s | Lobbies for the old destroyers; decision deferred |
 | Gordunsturn, Frankish Republic, Sharnhorst, Hauswitz, Belkuke, Everest, Winchester (AI) | No sales yet | Send the catalogue to their defence ministries |
+| Housternia (New World) | Commonwealth nation under Nuenberg | Sales follow Belka's line on Nuenberg |
 | Bomblandia, Alteran | **Hostile: never sell** | None |
 | Altennitz (own continent, northwest) | Competitor | None |
 

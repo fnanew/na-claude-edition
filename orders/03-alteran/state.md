@@ -3,7 +3,7 @@
 Private. Run by Claude as an AI nation (the GM put Alteran under Claude's control on 2026-12-14). Built from world/economy-1800.md, world/geography.md, world/history.md, diplomacy/treaty-of-sovion-1791.md and the Nuenberg transfer table. The real-world counterpart is **France (1945–46)**. Items marked **(proposal)** are Claude's choices for Alteran and stand unless the GM or mediator rules otherwise.
 
 ## 1. Government
-- Form **(proposal):** the **Fourth Republic**, a parliamentary republic proclaimed under the Constitution of 1796. The Third Republic was discredited by the loss of the Asvanii provinces in the civil war after 1791. The model is the French Fourth Republic: a strong National Assembly, weak governments and frequent cabinet crises.
+- Form **(proposal):** the **Fourth Republic**, a parliamentary republic proclaimed under the Constitution of 1796. The Third Republic was discredited by the loss of the Asvanii provinces in the civil war of 1793–1796. The model is the French Fourth Republic: a strong National Assembly, weak governments and frequent cabinet crises.
 - Head of state: **President of the Republic Lucien Morel** (Radical). Elected by Parliament for seven years; largely ceremonial, but he names the head of government and chairs the Council of National Defence.
 - Head of government: **President of the Council Henri Delacourt** (MRA). He leads a three-party "tripartite" coalition with a working majority.
 - Parliament: the National Assembly (elected every 5 years; next election in 1801) and the Council of the Republic (a weak upper house).
@@ -21,8 +21,11 @@ Private. Run by Claude as an AI nation (the GM put Alteran under Claude's contro
   - If the PCA leaves the government (or is pushed out), the result is large strikes in the mines, docks and arsenals for several turns.
   - Each failed government raises support for Valcourt's RPA. If the Republic looks unable to govern, the RPA may push for a new constitution.
 
+## 0. The 1st Stonksland War (GM, 2026-12-14)
+- Alteran was a founding member of the **Coalition of Central Stonksland** (with Bomblandia and Sovion), formed by backdoor agreement to topple Nuenberg. The war ran from December 1762 to the 1st Treaty of Sovion on 20 July 1767. The Coalition stayed in being while Polania and Koingrad were occupied, and Gordunsturn joined later. Details: world/history.md.
+
 ## 1a. The civil war and the Sorboyan north (GM lore 2026-12-14, details proposals)
-- **The civil war (1791–about 1794, proposal):** after the 2nd Stonksland War, Alteran fought two risings at once. In the south, the Asvanii provinces broke away and became the Asvanii Republic. In the north, the **Sorboyan Liberation Front (SLF)** rose for a Sorboyan state. The Republic defeated the SLF, but lost Asvanii.
+- **The civil war (1793–1796, GM 2026-12-14):** Alteran fought two risings at once. In the south, the Asvanii, who had borne the largest share of Alteran's losses in the 2nd Stonksland War, seceded over political unrest and Alteran's failure to win major economic concessions from the peace. By 1796 Alteran signed a ceasefire with them and **recognised the Asvanii Republic** (the Asvanii State, Nation 7). In the north, the **Sorboyan Liberation Front (SLF)** rose for a Sorboyan state. The Republic defeated the SLF, but lost Asvanii.
 - **The Sorboyans** are a major ethnic group in northern Alteran (proposal: about 4 million people, some 13% of the population, a majority in the three northern departments along the coast and the Sovion border, including the hinterland of Port-Royal). They have their own language, and a kin republic across the border: Sovion's Sorboya republic.
 - **The SLF in exile:** its surviving leaders and fighters live in Sorboya, on Sovion soil. The SLF is a member party of **The Internationale**, the bloc led by Sovion and Koingrad (diplomacy/the-internationale.md). Its public aim is "liberation" of the Sorboyan north. Alteran's position is that the SLF is a defeated armed rebellion and that sheltering it is an unfriendly act by a Coalition ally.
 - **The north since the war (proposal):** martial law ended in 1796, but the three northern departments remain under a special prefect with emergency powers. The Sorboyan language is tolerated in private but not in schools or courts. Many Sorboyans resent this. A legal, moderate Sorboyan party (the Union sorboyenne, ~3% of the Assembly) sits in Parliament and rejects armed struggle.
@@ -100,10 +103,10 @@ Not known to Alteran (do not act on it): anything in Sovion's or Koingrad's priv
 ## 7. Open questions for the GM
 1. Names of Alteran's capital, main naval base and cities. Lutèce and Port-Royal are placeholders.
 2. Where the Arabian Colony is, and which of its ports the Alteran station uses.
-3. Details of the Asvanii civil war: when the provinces broke away, and whether Alteran recognises the Asvanii Republic.
+3. ~~The Asvanii civil war~~: answered (GM): 1793–1796, ended by a ceasefire and Alteran's recognition of the Asvanii Republic.
 4. The green-hatched district on Occupied Polania's eastern edge on the pre-war map: was it Alteran's, and who holds it now?
 5. Does Alteran have any oil? (Assumed none.)
-6. The civil war's dates, the Sorboyan share of the population and the borders of the Sorboyan north (the figures in §1a are proposals).
+6. ~~The civil war's dates~~ (1793–1796, GM). Still open: the Sorboyan share of the population and the borders of the Sorboyan north (the figures in §1a are proposals).
 
 ## 8. Turn log
 | Turn | Date | Summary |

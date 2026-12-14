@@ -16,7 +16,7 @@ Private. Run by Claude as an AI nation. Built 2026-12-14 from world/economy-1800
 
 ## 2. Government (modelled on the United States, 1946–47)
 - **Form:** federal constitutional republic. A President elected every four years; a Congress of two houses (Senate and House of Representatives) that controls the budget and declares war; a Supreme Court.
-- **President (proposal):** **Harlan J. Whitfield** (Union Party), aged 62. A plain-spoken former senator who became President in 1797 when President Edward Laine died in office. He has never fought an election as President; the next one is in **November 1800** (about Turn 22). Internationalist and anti-communist, but wary of foreign wars.
+- **President:** **Harlan J. Whitfield** (American-style name, per the GM's 2026-12-14 request) (Union Party), aged 62. A plain-spoken former senator who became President in 1797 when President Edward Laine died in office. He has never fought an election as President; the next one is in **November 1800** (about Turn 22). Internationalist and anti-communist, but wary of foreign wars.
 - **Cabinet (proposals):** Secretary of State **Conrad Ashby** (a retired general, respected on all sides); Secretary of War **Robert Kellerman**; Secretary of the Navy **James Forsythe**; Secretary of the Treasury **Lyman Corwell** (hard money, balanced budgets).
 - **Congress:** the opposition **Liberty Party** won both houses in the 1798 mid-term elections on a programme of tax cuts and "bring the boys home". It is split:
   - internationalists under Senator **Elias Brandt**, chairman of the Foreign Relations Committee, who will back loans and treaties if they are bipartisan;
@@ -39,7 +39,8 @@ Private. Run by Claude as an AI nation. Built 2026-12-14 from world/economy-1800
 | Civil | $11.25 bn | **$433 M** |
 
 - Currency: **US dollar**, 0.8887 g gold ($35 per troy ounce). The dollar is the unit everyone in the game uses to compare economies, and is convertible to gold for foreign central banks. This is Altennitz's greatest source of power.
-- **The old Krone:** before the 1770s Altennitz used the **Altennitz Krone**, which several nations, Nuenberg among them, also used. The **Great Crash of the 1770s (proposal: 1771)** broke the Krone, wiped out foreign holders and dragged Nuenberg down. Altennitz then adopted the dollar. Nuenberg still resents it; Altennitz bankers see the debts as settled.
+- **The fall (GM, 2026-12-14):** in the early 1700s Conservative and Liberal groups fought for control in the **Central House** (the legislature of the time), and the strife ate at the pillars of Altennitz's power. Investors fled in **Black February**, the leaders turned inward, and rising nationalism abroad hastened the decline. Details: world/history.md.
+- **The Altennitz era (GM, 2026-12-14):** Altennitz used to **dominate Stonksland**, and many nations, Nuenberg among them, used the **Altennitz Krone**. The **collapse of the Altennitz stock market and the Krone in the 1750s** ended that era: it broke the Krone, wiped out foreign holders and dragged Nuenberg down. Altennitz then adopted the dollar. Nuenberg still resents it; Altennitz bankers see the debts as settled.
 - **Industry:** the largest steel, oil, motor, aircraft, chemical and machine-tool industries in the world; self-sufficient in oil, coal, food and most metals. War-reserve stocks of weapons and surplus ships (Liberty-type freighters and T2-type tankers) are large and can be sold.
 - **Foreign economic tools:** the **Export-Import Bank** (state loans) and private banks; surplus sales; licences for Altennitz designs. The Nuenberg-Altennitz Line is a shipping company jointly owned by Nuenberg and Altennitz interests.
 
@@ -53,7 +54,7 @@ Full detail in the public forms: submissions/17-altennitz-OOB-army-1800.md, -OOB
 - **Technology edges:** the atomic bomb, VT (proximity) fuzes, centimetric radar in quantity, underway replenishment, the B-29.
 
 ## 5. Atomic weapons (SECRET)
-Public form: submissions/17-altennitz-E1-atomic.md. The figures below are known only to the President, the Atomic Energy Commission and a few officers. **(proposals; mediator to confirm.)**
+Public form: submissions/17-altennitz-E1-atomic.md. **Public (GM, 2026-12-14):** everyone knows Altennitz has the bomb; **nobody knows how many**. The figures below are known only to the President, the Atomic Energy Commission and a few officers. Other nations must not act on them. **(proposals; mediator to confirm.)**
 - **History:** first test in the homeland desert in 1795, announced to the world the same week. **Never used in war.**
 - **Stockpile on 1 January 1800:** **6 Mk III implosion bombs** (6 plutonium cores and 6 non-nuclear assemblies). No Mk I gun-type bombs remain.
 - **Production:** about **1 new core every 4 turns** (about 6 a year), limited by plutonium.
@@ -62,8 +63,9 @@ Public form: submissions/17-altennitz-E1-atomic.md. The figures below are known 
 - **Policy (proposal, President Whitfield):** the bomb is a weapon of last resort, never used first against a state that has not attacked Altennitz or its forces. Altennitz will not share atomic information with anyone. It wants to keep its monopoly as long as possible, and to make any international control of atomic energy work on its terms.
 
 ## 6. Treaties and standing relationships
-- **Not a party to the Treaty of Sovion (1791)** and not a Coalition member. **(proposal)** Altennitz stayed neutral in the 2nd Stonksland War and sold raw materials and goods for cash to buyers who could carry them away. It supports the treaty's ban on Nuenberg atomic work.
-- **Frankish Republic:** the nearest coast to the Fairhaven group. **(proposal)** Altennitz has held the islands since before the 1770s; the Frankish Republic does not dispute them, and Fairhaven trades heavily with Frankish ports, above all Havrebourg, the main port and the transhipment port for the eastern trade. The Frankish Republic buys Altennitz goods (it bought DC-3-type transports in 1797). The Dockworker Party of Frankia (Internationale member) is strong in those ports.
+- **Broker of the 1st Treaty of Sovion (GM, 2026-12-14):** Altennitz negotiated the 1767 peace that ended the 1st Stonksland War and kept a near status quo, leaving Polania with Nuenberg.
+- **Not a party to the 2nd Treaty of Sovion (1791)** and not a Coalition member. **(proposal)** Altennitz stayed neutral in the 2nd Stonksland War and sold raw materials and goods for cash to buyers who could carry them away. It supports the treaty's ban on Nuenberg atomic work.
+- **Frankish Republic:** the nearest coast to the Fairhaven group. **(proposal)** Altennitz has held the islands since the Altennitz era, before the 1750s; the Frankish Republic does not dispute them, and Fairhaven trades heavily with Frankish ports, above all Havrebourg, the main port and the transhipment port for the eastern trade. The Frankish Republic buys Altennitz goods (it bought DC-3-type transports in 1797). The Dockworker Party of Frankia (Internationale member) is strong in those ports.
 - **Everest and New Wetlands:** the closest friend among the Stonksland powers **(proposal)**: a parliamentary democracy, a fellow trading nation, and the natural partner for intelligence sharing.
 - **Belka (GM, 2026-12-14):** a constitutional monarchy with a thriving industry on the New World continent to the east, far from Altennitz. It is **hostile to Alteran and Bomblandia** and never sells them anything. Since it beat Bomblandia, no major power wants to intervene in the New World, so Belka has **sold off large parts of its military stocks**, for example the T-45 tanks that Koingrad bought on credit and partly paid for in raw materials. For Altennitz, Belka is a correct but distant partner and a **competitor in the surplus-arms market**. Its sales to communist Koingrad, and its PMC (Asgaard), annoy the Whitfield administration.
   - Effect on Altennitz policy: Alteran and Bomblandia cannot buy from Belka, so Altennitz is their natural supplier. Altennitz wants to be the supplier of choice for non-communist buyers before Belkan surplus reaches them.
@@ -81,7 +83,7 @@ Public or plausibly observed by its embassies, attachés, naval patrols and sign
 - Koingrad's army has many Belkan T-45 tanks (bought on credit, part-paid in raw materials) and Belkan Me-11 recoilless rifles. Belka has been selling its surplus widely since its war with Bomblandia.
 - Signals intelligence suspects a chain of Sovion and Koingrad radar stations along the strait. Exact sites are not known.
 - Nuenberg: the Kaiser's fragile centre government under Chancellor Albrecht; the rising nationalist NVP; a proud navy, still the second in Stonksland, with no carriers; its oil-backed Deutschemark.
-- Bomblandia's navy was halved by Belka's air forces in the war; Alteran lost its Asvanii provinces in a civil war.
+- Bomblandia's navy was halved by Belka's air forces before the 2nd Stonksland War; Alteran lost its Asvanii provinces in a civil war.
 
 Not known to Altennitz (do not act on it): anything in Sovion's or Koingrad's private orders or forms that has not been observed, any secret agreements, secret research or reactor sites, war plans and exact unit strengths.
 

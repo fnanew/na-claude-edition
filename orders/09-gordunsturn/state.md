@@ -63,6 +63,7 @@ Full order of battle: submissions/09-gordunsturn-OOB-1800.md. Equipment: the 09-
 - **Edges:** good light and heavy AA (the 20 mm and 34 mm guns are an export line), compact and fortified Westmark defences, a little jet experience. **Weaknesses:** few tanks and mostly medium ones, dependence on Nuenberg's treaty oil, a tiny navy with only one sea outlet, and jets with engines that last about 25 hours.
 
 ## 5. Treaty of Sovion (1791): Gordunsturn's rights and duties
+- **History (GM, 2026-12-14):** not a founding member. The Coalition of Central Stonksland (Bomblandia, Sovion, Alteran) fought Nuenberg in the 1st Stonksland War (1762–1767) and stayed in being while Polania and Koingrad were occupied; Gordunsturn joined it later and fought in the 2nd war.
 - Coalition member and signatory. Shares the duty to enforce Nuenberg's **atomic ban**; a Nuenberg restart is a casus belli for the Coalition.
 - Receives **10% of Nuenberg's oil** and a share of Nuenberg's fleet (1 light cruiser, 4 torpedo boats) and of its experimental aviation.
 - Holds the recovered Westmark.

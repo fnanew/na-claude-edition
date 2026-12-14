@@ -4,7 +4,7 @@ Private. Run by Claude as an AI nation (set up 2026-12-14 at the GM's request). 
 
 ## 1. What the GM has set
 - A constitutional monarchy with a thriving industrial sector, on the New World continent to the east, off the map.
-- Its air forces destroyed about half of Bomblandia's navy in the 2nd Stonksland War.
+- Its air forces destroyed about half of Bomblandia's navy in the New World Expedition, **before** the 2nd Stonksland War (GM, 2026-12-14).
 - Asgaard PMC is Belkan and holds the New World Colony under the Treaty of Sovion.
 - It designed the Me-11 recoilless rifle (used by Koingrad, built there under licence) and sold Koingrad about 2,000 T-45 tanks, **paid on credit and with a handful of natural resources**. Koingrad now builds its own KTAN-P98 tanks.
 - **Belka is hostile to Alteran and Bomblandia, and never sells Belkan arms or assets to either** (GM, 2026-12-14).
@@ -12,6 +12,8 @@ Private. Run by Claude as an AI nation (set up 2026-12-14 at the GM's request). 
 - **Altennitz is on its own continent to the northwest**, not in the New World.
 - **Capital: Dinsmark** (GM, 2026-12-14).
 - **Asgaard is a conglomerate**, not only a PMC (GM, 2026-12-14): see section 4a.
+- **Jingapore**, an island nation in the New World with advanced naval and air forces, **supported Belka's air campaign against Bomblandia** (GM, 2026-12-14).
+- **Bomblandia's New World colonies**, spread across the continent, were **lost to Belka after the New World Liberation War** (GM, 2026-12-14). The other New World nations are in world/off-map-nations.md.
 
 ## 4a. The Asgaard group (GM lore 2026-12-14; details marked proposal)
 | Arm | What it does |
@@ -28,10 +30,12 @@ Private. Run by Claude as an AI nation (set up 2026-12-14 at the GM's request). 
 - **Rügen calls:** the yearly call (proposal: in late summer, about Turns 16–17) is the most visible Belkan presence in Stonksland, and a goodwill event with Koingrad.
 
 ## 2. Belka's war, read by Claude **(proposal; lore gap 1)**
-- Belka was **not** a Coalition member and **not** a signatory of the Treaty of Sovion.
-- Nuenberg's New World Colony lies on Belka's continent. In 1790 the Coalition sent the Bomblandian main fleet east to seize it. Belka, which saw a Coalition base on its own continent as a threat, declared itself Nuenberg's co-belligerent in the New World only.
-- The RBAF's Strike Wings and Bomber Command caught the Bomblandian fleet off the New World coast and in its forward anchorage, and destroyed about half of it in a few weeks.
-- Belka and the Coalition signed a separate armistice in 1791. The treaty's clause on the colony ("its fate is for the New World nations to decide; it is given to Asgaard PMC") was the compromise: Nuenberg lost the colony, the Coalition got no base there, and Belka got a friendly, Belkan-run buffer.
+- **Corrected 2026-12-14 (GM):** the Bomblandian naval expedition to the New World came **before** the 2nd Stonksland War, with Alteran escorting the fleet. Full record: history/2nd-stonksland-war-1789-1791.md, section 7.
+- **The Decolonization War (GM, 2026-12-14):** Belka, Knauistan, Jingapore and Brazilia against Bomblandia. After the 1787 expedition was destroyed, they pushed Bomblandia out of the New World by 1788.
+- Mediator reading: the expedition was the last big campaign of the war (1787). Bomblandia sent its main fleet east to hold its New World holdings; the RBAF's Strike Wings and Bomber Command caught it at sea and in its forward anchorage and destroyed about half of it in a few weeks. The fighting ended in an armistice, not a peace treaty.
+- Belka was **not** a belligerent in the 2nd Stonksland War, **not** a Coalition member and **not** a signatory of the Treaty of Sovion. Asgaard PMC fought in that war: Sovion hired it, and it took Nuenberg's New World Colony (GM, 2026-12-14). The treaty's clause on the colony ("its fate is for the New World nations to decide; it is given to Asgaard PMC") suited Belka: Nuenberg lost the colony, no Coalition state got a base there, and Belka got a friendly, Belkan-run buffer.
+- **Jingapore's part (GM):** Jingapore's forces attacked the Bomblandian fleet directly alongside the RBAF, and Jingapore gave the campaign logistical support. Belka owes it a debt it does not forget.
+- **The New World Liberation War (GM name):** the New World's name for this war. Afterwards Bomblandia's **4 major colonies** (Higashikaze, Shin-Kurehama, Hōraishū, Kōzandai) passed to Belka and are now **Belkan protectorates** (GM). They are separate from Asgaard's New World Colony (Nuenberg's until 1791).
 - There is still no formal peace treaty between Belka and Bomblandia, only the armistice. Relations are hostile (GM).
 - **Alteran (GM approved 2026-12-14):** Alteran ships escorted the Bomblandian expedition, and Alteran insisted at the armistice talks that Belka pay for the sunken ships. Belka refused, and has treated Alteran as an enemy since.
 
@@ -49,7 +53,7 @@ Private. Run by Claude as an AI nation (set up 2026-12-14 at the GM's request). 
   | Belkan Workers' League (communist) | 12 | Small; wants Belka to join The Internationale and stop selling to "imperialists" |
 - **Lobbies:** the "arms ring" (Royal Arsenal management, Mehlberg, the four aircraft makers) and Asgaard PMC, which funds Liberal-Industrial and Crown and Country members and the veterans' associations.
 - **Security:** the Royal Security Service (counter-intelligence, home) and the Foreign Intelligence Bureau (abroad).
-- **Mood:** confident and prosperous. Belka won its part of the war without losing territory, and the arms trade has paid well since. There is quiet unease that selling 2,000 tanks to a communist republic may come back to bite.
+- **Mood:** confident and prosperous. Belka won its war with Bomblandia without losing territory, and the arms trade has paid well since. There is quiet unease that selling 2,000 tanks to a communist republic may come back to bite.
 
 ## 4. Economy and money **(proposal; flag for the mediator)**
 - **Population:** about 35 million. **Output per head:** about $800, well above Stonksland nations and below Altennitz ($1,000), because Belka was not bombed and its industry ran flat out through the war.
@@ -91,7 +95,12 @@ Reduced after the war: Belka sold large shares of its stock abroad (never to Alt
 | **Gordunsturn** (AI) | Correct | Signed the armistice with Belka. Has minor offshore oil in its EEZ, a possible small supplier |
 | **Altennitz** (AI) | Rival | On its own continent to the northwest. The largest economy and the only atomic power; Belka's main competitor in machine tools and finance |
 | **Asgaard PMC** | Belkan company under Crown licence | Holds the New World Colony; lobbies for surplus destroyers |
-| Other New World nations | Unknown | Lore gap 2 |
+| **Jingapore** | **Closest New World partner** | Supported the air campaign against Bomblandia (GM). Advanced navy and air force. **A large buyer of Belkan weapons** (GM) |
+| **Former Bomblandian Colonies** | **Belkan protectorates** (GM): Higashikaze, Shin-Kurehama, Hōraishū, Kōzandai | Lost by Bomblandia after the New World Liberation War (GM) |
+| **Knauistan** | Customer and wartime ally | Germanic dictatorship, not expansionist. Fought beside Belka in the Decolonization War (GM). **A large buyer of Belkan weapons** (GM). Belka's liberal politics and Knauistan's regime do not mix, but the trade is good |
+| **Housternia** | Correct | A Commonwealth nation **under Nuenberg** (GM), New Zealand-like. Nuenberg's last foothold in the New World; watch it for any Nuenberg move toward the old colony |
+| Other New World nations | See world/off-map-nations.md | Gran Columbie, Brazilia, Andean, Fathomhive. Relations proposed there |
+| **Irawluti** (Arabia) | Host of Brokkr's rigs (GM accepted) | South-west Irawluti and offshore, 100–150 km across the gulf from Bomblandia's colony |
 
 ## 7. What Belka knows (intelligence picture)
 Public or plausibly known:
@@ -119,9 +128,9 @@ Settled by the GM on 2026-12-14: Dinsmark is the capital; Asgaard is a conglomer
 
 Still open:
 1. **Which side was Belka on?** Claude's reading is in section 2: Nuenberg's co-belligerent in the New World only, with a separate armistice in 1791. 
-2. **The New World:** what other nations share the continent, where the New World Colony is, and **who bought Belka's surplus ships, aircraft and tanks** besides Koingrad.
+2. **The New World:** ~~what other nations share the continent~~ (settled 2026-12-14, world/off-map-nations.md). Settled: **Knauistan and Jingapore** are large buyers of Belkan weapons besides Koingrad (GM). Still open: where the New World Colony is.
 3. **Distance:** how far Belka is from Stonksland by sea. Claude assumes 3–4 turns for deliveries.
-4. ~~Oil~~ Settled: Brokkr Energy's Arabian rigs (about 4.5 Mt a year). Open: where on the Arabian continent the rigs are, and how close to Bomblandia's colony.
+4. ~~Oil~~ Settled: Brokkr Energy's Arabian rigs (about 4.5 Mt a year). Open: where on the Arabian continent the rigs are, and how close to Bomblandia's colony. **Settled 2026-12-14:** south-western Irawluti and its offshore waters, about 100–150 km across the gulf from the colony.
 5. **GDP:** $28 bn (35 M people) is Claude's proposal. The lower alternative is $21 bn (30 M).
 6. ~~Koingrad's debt~~ Settled: about 250 M Rolas owed, about 2 M Rolas a turn (GM approved).
 

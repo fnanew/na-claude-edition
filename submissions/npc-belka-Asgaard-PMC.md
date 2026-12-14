@@ -5,6 +5,7 @@ Recorded 2026-12-13 from Koingrad's player. Status: ACCEPTED AS A NON-PLAYER FOR
 ## Background
 - A Belkan PMC with members from many countries.
 - It fought in the Stonksland War with 4 Asgaard Motor Rifle Regiments. A handful of Sovion and Koingrad citizens served with it.
+- In that war Sovion hired it, and it attacked and took Nuenberg's New World Colony (GM, 2026-12-14), which the Treaty of Sovion then left in its hands. See history/2nd-stonksland-war-1789-1791.md.
 - It has lobbying influence in Belka.
 
 ## The Asgaard group (GM, 2026-12-14)

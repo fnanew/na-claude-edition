@@ -11,6 +11,7 @@ Submitted 2026-12-12. Status: ACCEPTED. Gaps filled with mediator defaults (mark
 - Armed forces commanded by the Minister of Military Affairs (form says Minister of Defense; treated as the same post).
 - Regions: each republic has a Sovion People's Council (legislature) led by a First Secretary.
 - Factions: Larists and Smokleninists, named for the Deputy Premir and the Premir.
+- Origin (GM, 2026-12-14): Sovion grew out of the Chervolkan Empire, an Austria-Hungary-style dual monarchy. The Smokleninists revolted against the Chervolkan crown, the Larists against the Sovalkan crown. The empire fell in the 1730s when the Emperor died without heirs, and populist communists from both camps reformed it into Sovion.
 
 ## Clarifications (player, 2026-12-12)
 - Parliament: elections every 2 years.

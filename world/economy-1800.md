@@ -16,7 +16,7 @@ Set by the mediator on 2026-12-12. GDP comes from population × output per head 
 | 4 | Bellarus | Dinar (din) | 50.00 per $ | 0.0178 g | Yugoslav dinar, 1945 rate 50/$ |
 | 5 | Koingrad | Rola (Rola) | 4.44 per $ | 0.2000 g | Player-set: 0.20 g gold |
 | 6 | Nuenberg | Deutschemark (ℳ) | 2.96 per $ | 0.3000 g | Mediator-set: 0.30 g gold or 1/3 barrel oil |
-| 7 | Asvanii Republic | Asvanii franc (AF) | 43.83 per $ | 0.0203 g | Belgian franc, 1944–45 rate 43.83/$ |
+| 7 | Asvanii Republic (Asvanii State) | Asvanii franc (AF) | 43.83 per $ | 0.0203 g | Belgian franc, 1944–45 rate 43.83/$ |
 | 8 | Frankish Republic | Frankish franc (FF) | 4.30 per $ | 0.2067 g | Swiss franc, 4.30/$ |
 | 9 | Gordunsturn | Reichsmark (RM) | 10.00 per $ | 0.0889 g | German Reichsmark, Allied military rate 10/$ (Germanic counterpart assumed) |
 | 10 | Hauswitz | Schilling (S) | 10.00 per $ | 0.0889 g | Austrian schilling, 1945–46 rate 10/$ (Germanic counterpart assumed) |
@@ -30,7 +30,7 @@ Set by the mediator on 2026-12-12. GDP comes from population × output per head 
 
 Notes:
 - For Gordunsturn, Hauswitz and Sharnhorst ("Germanic nation"), the mediator picked German, Austrian and Danish currencies. Belkuke has no stated counterpart, so it uses the Portuguese escudo. Winchester uses the Canadian dollar, so that it does not share the pound with Everest; this replaces the Tidemark example. The GM can change any of these.
-- Altennitz now uses the dollar. The "Altennitz Krone" from Nuenberg's lore is read as Altennitz's old currency, replaced after the 1920s-era collapse.
+- Altennitz now uses the dollar. The "Altennitz Krone" from Nuenberg's lore is read as Altennitz's old currency, replaced after the collapse of the Altennitz stock market and the Krone in the 1750s (GM, 2026-12-14). Before then Altennitz dominated Stonksland and many nations used the Krone.
 
 ## Turn 1 economies
 US dollars (1945) are the standard unit for comparing nations (GM rule, 2026-12-13). Each figure is also given in the nation's own currency.
