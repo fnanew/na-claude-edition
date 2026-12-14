@@ -128,6 +128,9 @@ The treaty that ended the 2nd Stonksland War. Full text and its effects are in d
 - Nuenberg still has a Kaiser. Extremists want to remove him, so **his position relies on the support of the military**.
 - The extremists are **socialists, nationalists, libertarians and liberals**, united by a dislike of any form of monarchy (GM).
 
+## Peoples and leaders (GM, 2026-12-14)
+- Each nation's people, naming style and current leader: world/stonksland-nations.md.
+
 ## The wider world (GM, 2026-12-14)
 - **Arabian Colony:** off the map to the west. It is like Kuwait in culture and resources: desert, oil-rich, with a small population. Bomblandia has held it since 1791, and Sovion and Alteran have naval leases there. Mediator effects: it gives Bomblandia its own oil and a western naval base. Its oil also makes Bomblandia less dependent on imports, and the colony is a target worth defending.
 - **The New World:** a continent to the east, off the map. It includes Belka, a constitutional monarchy with a thriving industrial sector. Belka's air force sank half of Bomblandia's fleet. Asgaard PMC is Belkan, and it holds the New World Colony under the treaty.
