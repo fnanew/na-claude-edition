@@ -83,3 +83,126 @@ Nations with their own government records are not repeated here: Bomblandia, Sov
 - **Parties:** Frontier Party (in government; fishing, timber and mining interests); Statehood Party (closer ties with Altennitz, even union); Labor Party; the **Communist Party of Arcadia**, a member of The Internationale, strong among cannery and mine workers.
 - **Fault lines:** Altennitz's pull from the north-west, the Communists' hold on some workforces, and the huge distances.
 - **Stance:** neutral, poor in people and rich in fish, timber and minerals. Altennitz's Kessel Island lies nearby.
+
+# Off-map nations
+Added 2026-12-15 at the GM's request. These build on the profiles in world/off-map-nations.md and keep everything the GM has set there. As above, names, parties and details are **proposals**. Belka has its own full file (orders/belka/state.md).
+
+## The New World
+
+### Housternia (Dominion of Housternia)
+- **Model:** New Zealand, as a Commonwealth nation under Nuenberg (GM). English names, with a Germanic Governor-General.
+- **Form:** a self-governing dominion. Nuenberg's Kaiser is head of state; a **Governor-General** acts for him; the elected **House of Representatives** chooses the Prime Minister. Nuenberg controls neither its parliament nor its budget.
+- **Head of state:** Kaiser Friedrich IV of Nuenberg, represented by **Governor-General Graf Konrad von Lessing**.
+- **Head of government:** **Prime Minister William Hartley**, Reform Party.
+- **Parties:** Reform Party (farmers and exporters; loyal to the crown); Labour Party (the towns and the freezing works; wants a looser tie to Nuenberg); a small Republican League.
+- **Fault lines:** how close to stay to Nuenberg, especially if Nuenberg's Nationalists try to use Housternia against the Treaty of Sovion's limits.
+- **Stance:** loyal to the Nuenberg crown, trades with Belka, avoids conflict.
+
+### Gran Columbie (Republic of Gran Columbie)
+- **Model:** Gran Colombia and Venezuela. Spanish names.
+- **Form:** a presidential republic. A President elected for 5 years; a **Congress** of a Senate and a Chamber of Deputies. The army is the arbiter when politics break down.
+- **Head of state and government:** **President Rafael Montenegro Ibarra**, Liberal Party, elected 1798.
+- **Key figure:** **General Augusto Salcedo**, Minister of War, the army's voice in government.
+- **Parties:** Liberal Party (the oil cities and the middle class; wants a bigger share of oil revenue from the foreign companies); Conservative Party (the Church and the landowners); Democratic Action (reformist left).
+- **Fault lines:** the oil money against the countryside, and the army against the parties.
+- **Stance:** neutral; sells oil to anyone who pays, while foreign concessions remain a political fight.
+
+### Brazilia (United States of Brazilia)
+- **Model:** Brazil in 1945, just after the end of one-man rule. Portuguese names.
+- **Form:** a federal presidential republic of states. A President elected for 5 years; a **National Congress** of a Senate and a Chamber of Deputies.
+- **Head of state and government:** **President Otávio Fonseca Barreto**, Social Democratic Party, a former general who served in the Decolonization War.
+- **Key figure:** **Severino Andrade**, the former strongman, now a senator and leader of the Labour Party.
+- **Parties:** Social Democratic Party (the state machines, in government); Labour Party (Andrade's urban base); National Democratic Union (liberal opposition).
+- **Fault lines:** the shadow of the old regime, and the rich south against the poor north.
+- **Stance:** inward-looking since the war; friendly to Belka as an old ally.
+
+### Andean (Republic of the Andes)
+- **Model:** Peru and Bolivia. Spanish names.
+- **Form:** an oligarchic presidential republic. A President elected on a narrow, literacy-limited franchise; a **Congress** controlled by the landowning and mining families.
+- **Head of state and government:** **President Ignacio Valdivia Echeverría**, National Union, aged 64.
+- **Parties:** National Union (the mine owners and the great estates); Popular Alliance (reformist, the first to speak for the Indigenous majority; often banned); the miners' unions.
+- **Fault lines:** the Spanish-descended elite against the Indigenous majority, and mine owners against miners. A coup or a rising is always possible.
+- **Stance:** neutral; a mineral supplier to anyone who pays.
+
+### Fathomhive (Republic of Fathomhive)
+- **Model:** the German communities of southern Brazil, Argentina and Chile, as one nation. Mixed Spanish and German names.
+- **Form:** a parliamentary republic. A President elected by Parliament; a Prime Minister who answers to the elected **Chamber**.
+- **Head of state:** **President Alberto Krüger Salas**, aged 61.
+- **Head of government:** **Prime Minister Ernst Wiedemann**, Civic Union.
+- **Parties:** Civic Union (Germanic farmers and tradesmen, the largest party); Radical Party (the Spanish-speaking towns); a small German-National Bund that looks to Nuenberg's Nationalists.
+- **Fault lines:** the Germanic community's ties to Stonksland against loyalty to the republic.
+- **Stance:** neutral; welcomes emigrants and trade from Nuenberg and Koingrad alike.
+
+### Jingapore (Republic of Jingapore)
+- **Model:** Singapore, as a rich, heavily armed island republic. Chinese and Malay names.
+- **Form:** a tightly run parliamentary republic. A President as head of state; a Prime Minister and cabinet from the dominant party in the elected **Legislative Assembly**. A strong civil service and a defence establishment out of proportion to its size.
+- **Head of state:** **President Tan Wei Ming**, aged 66.
+- **Head of government:** **Prime Minister Lim Kah Seng**, Island Union League, in office since the Decolonization War.
+- **Key figure:** **Admiral Abdul Rahman Osman**, Chief of Defence, who led Jingapore's forces against the Bomblandian fleet.
+- **Parties:** Island Union League (dominant; trade, defence, partnership with Belka); a weak Labour Front.
+- **Fault lines:** few inside; the main worry is Bomblandia's rebuilt fleet.
+- **Stance:** Belka's closest New World partner and a large buyer of Belkan weapons (GM).
+
+### Knauistan (State of Knauistan)
+- **Model:** a Germanic authoritarian state like Salazar's Portugal. German names.
+- **Form:** a one-party corporate state. A **Leader of the State** holds real power; a President with a ceremonial role; a **Corporative Chamber** of guilds, Church and army representatives, which advises but cannot overturn the Leader.
+- **Leader of the State:** **Dr. Anton Ritter von Haldenstein**, aged 64, an economist who took power in a bloodless coup in 1779.
+- **President:** **General Konstantin Ebner**, aged 71.
+- **Party:** the **National Unity Front**, the only legal party. Opposition is banned; a secret police, the State Security Office, watches liberals and communists.
+- **Fault lines:** succession after the ageing Leader, and the army's loyalty.
+- **Stance:** not expansionist, but defends the continent. Fought Bomblandia in the Decolonization War and is a large buyer of Belkan weapons (GM).
+
+### The Belkan protectorates (the former Bomblandian Colonies)
+- **Status (GM):** Higashikaze, Shin-Kurehama, Hōraishū and Kōzandai are Belkan protectorates.
+- **Form (proposal):** each has a **Belkan Resident**, appointed by the Crown, who controls defence, foreign affairs and the ports, and a **local council** that runs everything else. Belkan Residents have Belkan names; councils are mixed local and settler bodies.
+  | Protectorate | Belkan Resident | Council leader | Notes |
+  |---|---|---|---|
+  | Higashikaze | Sir Lucian Hale | Chairman Taro Mizushima | The old capital; the largest Bomblandian-descended community |
+  | Shin-Kurehama | Air Commodore Viktor Brandt | Chairman Daniel Okafor-Reyes | The anchorage is now an RBAF and Royal Belkan Navy base |
+  | Hōraishū | Lady Imogen Ashdown | Chairwoman Maria Sant'Ana | Plantations, run for Belkan and local firms |
+  | Kōzandai | Mr. Oskar Lindqvist | Chairman Hideo Arakawa | Mines; ore shipped to Belka |
+- **Fault lines:** the settlers of Bomblandian descent are tolerated but watched; a few still look to Bomblandia.
+
+### The New World Colony (held by Asgaard PMC)
+- **Status (GM):** Nuenberg's until 1791, now held by Belka's Asgaard PMC under the 2nd Treaty of Sovion.
+- **Form (proposal):** a company territory. An **Asgaard Administrator** holds all power, under Belkan law and a Crown charter; local affairs are left to town councils.
+- **Administrator:** **Director Halvard Strand**, Asgaard PMC.
+- **Fault lines:** the Nuenberg-descended population, and Nuenberg's wish to have the colony back.
+
+## Arabia
+
+### East Turan Federation
+- **Model:** Turkey in 1945–46. Turkish names.
+- **Form:** a secular single-party republic now allowing other parties. A President elected by the **Grand National Assembly**; a Prime Minister and cabinet. The Federation is a union of Turkic provinces under one central government.
+- **Head of state:** **President Mehmet Rıza Aydemir**, Republican Union Party, aged 61.
+- **Head of government:** **Prime Minister Kemal Orhan Yalçın**.
+- **Parties:** Republican Union Party (the founding party, in power); the new Liberal Democrat Party (landowners and businessmen pushing for freer markets).
+- **Fault lines:** the move to multi-party politics, and the Kurdish population on the Aserai border.
+- **Stance:** neutral toward Stonksland; guards the northern sea routes and straits of Arabia.
+
+### Aserai (Republic of Aserai)
+- **Model:** the Republic of Mahabad (1946). Kurdish names.
+- **Form:** a young republic. A President chosen by a council of tribal chiefs and the national party; a small elected **People's Council**.
+- **Head of state and government:** **President Rebaz Shêxanî**, Aserai Democratic Party.
+- **Key figure:** **General Azad Rêbîn**, commander of the peshmerga, chief of the largest tribal confederation.
+- **Parties:** Aserai Democratic Party (nationalist, the only real party); the tribal chiefs as a separate power.
+- **Fault lines:** chiefs against the party, and neighbours who do not accept its borders.
+- **Stance:** looking for a patron; open to offers from Sovion and The Internationale, or from Belka.
+
+### Iraqutani (Kingdom of Iraqutani)
+- **Model:** Iraq in 1945. Arabic names.
+- **Form:** a constitutional monarchy. A young King under a **Regent**; a **Parliament** of an elected Chamber of Deputies and an appointed Senate, both dominated by landowners; a strong army officer corps.
+- **Head of state:** **King Zayd II**, aged 11, under **Regent Prince Abd al-Karim**.
+- **Head of government:** **Prime Minister Salim al-Haddad**, a veteran politician.
+- **Parties:** loose groupings around notables; a nationalist Independence Party; a banned Communist Party.
+- **Fault lines:** the army officers' nationalism, and the claim to the Arabian Colony as a lost province.
+- **Stance:** a rival of Bomblandia over the colony; hosts a minority Brokkr stake in its northern fields (optional, from the Brokkr proposal).
+
+### Irawluti (Empire of Irawluti)
+- **Model:** Iran in 1945. Persian names.
+- **Form:** a constitutional monarchy under a **Shah**, with an elected **Majlis** and an appointed Senate. Weak control over the tribes and provinces.
+- **Head of state:** **Shah Kourosh III Arsanian**, aged 26.
+- **Head of government:** **Prime Minister Dariush Tabrizi**.
+- **Parties:** the Court party (the Shah's men); the National Front (wants control of the oil); the People's Party (left wing, popular among oil workers).
+- **Fault lines:** foreign oil concessions, Brokkr Energy's above all, and the oil workers' unions.
+- **Stance:** suspicious of foreign oil companies and troops, but needs the money. Hosts Brokkr Energy's main field and rigs (GM).

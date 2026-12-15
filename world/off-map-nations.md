@@ -2,6 +2,8 @@
 
 Nations beyond the edge of the Stonksland map, as given by the GM on 2026-12-14. The GM's words come first in each profile. Everything marked **(proposal)** is the mediator's reading, which stands until the GM changes it. No populations, GDPs or force sizes are set yet; they will be fixed when a nation first matters in play.
 
+Full governments, leaders and parties: world/governments.md (Off-map nations).
+
 Related files: world/history.md (The wider world), orders/belka/state.md, orders/01-bomblandia/state.md, history/2nd-stonksland-war-1789-1791.md section 7.
 
 ## The New World (the continent to the east)
