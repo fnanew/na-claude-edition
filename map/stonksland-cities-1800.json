@@ -1,0 +1,792 @@
+[
+ {
+  "name": "Kanazono",
+  "x": 235,
+  "y": 426,
+  "nation": 1,
+  "type": "C",
+  "src": "map"
+ },
+ {
+  "name": "Kurehama",
+  "x": 204,
+  "y": 536,
+  "nation": 1,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Maikawa",
+  "x": 250,
+  "y": 752,
+  "nation": 1,
+  "type": "M",
+  "src": "new",
+  "lab": "l"
+ },
+ {
+  "name": "Tokunoura",
+  "x": 385,
+  "y": 610,
+  "nation": 1,
+  "type": "M",
+  "src": "new",
+  "lab": "l"
+ },
+ {
+  "name": "Sovion",
+  "x": 682,
+  "y": 438,
+  "nation": 2,
+  "type": "C",
+  "src": "map"
+ },
+ {
+  "name": "Belyostok",
+  "x": 458,
+  "y": 302,
+  "nation": 2,
+  "type": "M",
+  "src": "map",
+  "lab": "l"
+ },
+ {
+  "name": "Varnovo",
+  "x": 532,
+  "y": 299,
+  "nation": 2,
+  "type": "T",
+  "src": "map"
+ },
+ {
+  "name": "Plovgrad",
+  "x": 522,
+  "y": 329,
+  "nation": 2,
+  "type": "T",
+  "src": "map"
+ },
+ {
+  "name": "Sarajevac",
+  "x": 687,
+  "y": 244,
+  "nation": 2,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Budyšin",
+  "x": 792,
+  "y": 204,
+  "nation": 2,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Smokleningrad",
+  "x": 484,
+  "y": 411,
+  "nation": 2,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Brnovice",
+  "x": 457,
+  "y": 482,
+  "nation": 2,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Ružomberg",
+  "x": 431,
+  "y": 553,
+  "nation": 2,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Golgrad",
+  "x": 481,
+  "y": 600,
+  "nation": 2,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Banská Lehota",
+  "x": 633,
+  "y": 619,
+  "nation": 2,
+  "type": "T",
+  "src": "map"
+ },
+ {
+  "name": "Motovilikha",
+  "x": 942,
+  "y": 536,
+  "nation": 2,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Krakycow",
+  "x": 832,
+  "y": 594,
+  "nation": 2,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Warsava",
+  "x": 854,
+  "y": 712,
+  "nation": 2,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Mogilevka",
+  "x": 800,
+  "y": 430,
+  "nation": 2,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Lwówek",
+  "x": 760,
+  "y": 680,
+  "nation": 2,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Port-Royal",
+  "x": 1015,
+  "y": 108,
+  "nation": 3,
+  "type": "M",
+  "src": "map",
+  "lab": "r"
+ },
+ {
+  "name": "Saint-Malouin",
+  "x": 909,
+  "y": 137,
+  "nation": 3,
+  "type": "M",
+  "src": "map",
+  "lab": "l"
+ },
+ {
+  "name": "Rochebrune",
+  "x": 1200,
+  "y": 425,
+  "nation": 3,
+  "type": "M",
+  "src": "map",
+  "lab": "l"
+ },
+ {
+  "name": "Lutèce",
+  "x": 1040,
+  "y": 320,
+  "nation": 3,
+  "type": "C",
+  "src": "new",
+  "lab": "b"
+ },
+ {
+  "name": "Montfaucon",
+  "x": 1100,
+  "y": 500,
+  "nation": 3,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Chóśebuz",
+  "x": 880,
+  "y": 330,
+  "nation": 3,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Navahrad",
+  "x": 1330,
+  "y": 330,
+  "nation": 4,
+  "type": "C",
+  "src": "new",
+  "lab": "b"
+ },
+ {
+  "name": "Palessk",
+  "x": 1400,
+  "y": 440,
+  "nation": 4,
+  "type": "T",
+  "src": "new",
+  "lab": "l"
+ },
+ {
+  "name": "Kalinenberg",
+  "x": 380,
+  "y": 707,
+  "nation": 5,
+  "type": "M",
+  "src": "lore",
+  "lab": "l"
+ },
+ {
+  "name": "Vänersborg",
+  "x": 406,
+  "y": 676,
+  "nation": 5,
+  "type": "M",
+  "src": "lore",
+  "lab": "l"
+ },
+ {
+  "name": "Henån",
+  "x": 388,
+  "y": 687,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Munkedal",
+  "x": 437,
+  "y": 659,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Gunnarn",
+  "x": 470,
+  "y": 669,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Køge",
+  "x": 477,
+  "y": 700,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Orust",
+  "x": 349,
+  "y": 735,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Borås",
+  "x": 380,
+  "y": 740,
+  "nation": 5,
+  "type": "M",
+  "src": "lore"
+ },
+ {
+  "name": "Visby",
+  "x": 438,
+  "y": 794,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Söderhamn",
+  "x": 476,
+  "y": 799,
+  "nation": 5,
+  "type": "M",
+  "src": "lore"
+ },
+ {
+  "name": "Solna",
+  "x": 424,
+  "y": 814,
+  "nation": 5,
+  "type": "M",
+  "src": "lore",
+  "lab": "l"
+ },
+ {
+  "name": "Malmö",
+  "x": 425,
+  "y": 841,
+  "nation": 5,
+  "type": "M",
+  "src": "lore",
+  "lab": "r"
+ },
+ {
+  "name": "Gothenburg",
+  "x": 259,
+  "y": 831,
+  "nation": 5,
+  "type": "M",
+  "src": "lore",
+  "lab": "t"
+ },
+ {
+  "name": "Mölndal",
+  "x": 235,
+  "y": 831,
+  "nation": 5,
+  "type": "M",
+  "src": "lore",
+  "lab": "l"
+ },
+ {
+  "name": "Åsa",
+  "x": 239,
+  "y": 823,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Hovås",
+  "x": 257,
+  "y": 843,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Barnarp",
+  "x": 337,
+  "y": 826,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Jönköping",
+  "x": 356,
+  "y": 850,
+  "nation": 5,
+  "type": "M",
+  "src": "lore",
+  "lab": "b"
+ },
+ {
+  "name": "Varberg",
+  "x": 224,
+  "y": 886,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Taberg",
+  "x": 341,
+  "y": 888,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Fårö",
+  "x": 441,
+  "y": 888,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Nar",
+  "x": 463,
+  "y": 879,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Helsingborg",
+  "x": 220,
+  "y": 904,
+  "nation": 5,
+  "type": "M",
+  "src": "lore",
+  "lab": "l"
+ },
+ {
+  "name": "Koingrad",
+  "x": 458,
+  "y": 918,
+  "nation": 5,
+  "type": "C",
+  "src": "lore"
+ },
+ {
+  "name": "Rønne",
+  "x": 401,
+  "y": 933,
+  "nation": 5,
+  "type": "M",
+  "src": "lore",
+  "lab": "b"
+ },
+ {
+  "name": "Stege",
+  "x": 385,
+  "y": 940,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Nysted",
+  "x": 375,
+  "y": 951,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "Höllviken",
+  "x": 320,
+  "y": 956,
+  "nation": 5,
+  "type": "M",
+  "src": "lore",
+  "lab": "b"
+ },
+ {
+  "name": "Rødby",
+  "x": 473,
+  "y": 957,
+  "nation": 5,
+  "type": "M",
+  "src": "lore"
+ },
+ {
+  "name": "Binz",
+  "x": 270,
+  "y": 945,
+  "nation": 5,
+  "type": "T",
+  "src": "lore"
+ },
+ {
+  "name": "City Rügen",
+  "x": 274,
+  "y": 962,
+  "nation": 5,
+  "type": "M",
+  "src": "lore",
+  "lab": "l"
+ },
+ {
+  "name": "Nuenberg",
+  "x": 690,
+  "y": 889,
+  "nation": 6,
+  "type": "C",
+  "src": "map"
+ },
+ {
+  "name": "Hafenburg",
+  "x": 597,
+  "y": 885,
+  "nation": 6,
+  "type": "M",
+  "src": "map",
+  "lab": "l"
+ },
+ {
+  "name": "Kielmünde",
+  "x": 605,
+  "y": 965,
+  "nation": 6,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Grenzfeld",
+  "x": 600,
+  "y": 740,
+  "nation": 6,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Ostmarkt",
+  "x": 738,
+  "y": 785,
+  "nation": 6,
+  "type": "T",
+  "src": "new",
+  "lab": "l"
+ },
+ {
+  "name": "Asvanbourg",
+  "x": 1126,
+  "y": 663,
+  "nation": 7,
+  "type": "C",
+  "src": "map"
+ },
+ {
+  "name": "Courtenbeek",
+  "x": 1065,
+  "y": 740,
+  "nation": 7,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Aarenbourg",
+  "x": 1280,
+  "y": 818,
+  "nation": 8,
+  "type": "C",
+  "src": "map"
+ },
+ {
+  "name": "Nordhaven",
+  "x": 1227,
+  "y": 631,
+  "nation": 8,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Havrebourg",
+  "x": 1440,
+  "y": 780,
+  "nation": 8,
+  "type": "M",
+  "src": "new"
+ },
+ {
+  "name": "Kesselmünde",
+  "x": 1380,
+  "y": 965,
+  "nation": 8,
+  "type": "M",
+  "src": "new"
+ },
+ {
+  "name": "Valmont",
+  "x": 1180,
+  "y": 930,
+  "nation": 8,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Gordenstadt",
+  "x": 874,
+  "y": 894,
+  "nation": 9,
+  "type": "C",
+  "src": "map"
+ },
+ {
+  "name": "Südhafen",
+  "x": 766,
+  "y": 933,
+  "nation": 9,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Westerburg",
+  "x": 790,
+  "y": 840,
+  "nation": 9,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Dortheim",
+  "x": 1010,
+  "y": 880,
+  "nation": 9,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Essenbruck",
+  "x": 930,
+  "y": 1000,
+  "nation": 9,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Innsbrugg",
+  "x": 1110,
+  "y": 1010,
+  "nation": 10,
+  "type": "C",
+  "src": "new"
+ },
+ {
+  "name": "Kemptal",
+  "x": 1185,
+  "y": 1050,
+  "nation": 10,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Zagorac",
+  "x": 1290,
+  "y": 1060,
+  "nation": 11,
+  "type": "C",
+  "src": "new"
+ },
+ {
+  "name": "Splitovo",
+  "x": 1390,
+  "y": 1075,
+  "nation": 11,
+  "type": "M",
+  "src": "new"
+ },
+ {
+  "name": "Weserhafen",
+  "x": 752,
+  "y": 1122,
+  "nation": 12,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Harzburg",
+  "x": 913,
+  "y": 1181,
+  "nation": 12,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Kasselberg",
+  "x": 1110,
+  "y": 1190,
+  "nation": 12,
+  "type": "C",
+  "src": "new"
+ },
+ {
+  "name": "Erfurtal",
+  "x": 1300,
+  "y": 1200,
+  "nation": 12,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Ostkap",
+  "x": 1420,
+  "y": 1310,
+  "nation": 12,
+  "type": "M",
+  "src": "new"
+ },
+ {
+  "name": "Fenmouth",
+  "x": 734,
+  "y": 1220,
+  "nation": 13,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Oilwick",
+  "x": 830,
+  "y": 1240,
+  "nation": 13,
+  "type": "M",
+  "src": "map"
+ },
+ {
+  "name": "Pembury",
+  "x": 640,
+  "y": 1400,
+  "nation": 13,
+  "type": "C",
+  "src": "new"
+ },
+ {
+  "name": "Marshton",
+  "x": 820,
+  "y": 1480,
+  "nation": 13,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Kingsbridge",
+  "x": 620,
+  "y": 1560,
+  "nation": 13,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Winchester",
+  "x": 1180,
+  "y": 1420,
+  "nation": 14,
+  "type": "C",
+  "src": "new"
+ },
+ {
+  "name": "Dunmere",
+  "x": 1000,
+  "y": 1460,
+  "nation": 14,
+  "type": "M",
+  "src": "new"
+ },
+ {
+  "name": "Halbrook",
+  "x": 1450,
+  "y": 1460,
+  "nation": 14,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Eastholme",
+  "x": 1660,
+  "y": 1520,
+  "nation": 14,
+  "type": "M",
+  "src": "new"
+ },
+ {
+  "name": "Kailani",
+  "x": 60,
+  "y": 1180,
+  "nation": 15,
+  "type": "T",
+  "src": "new"
+ },
+ {
+  "name": "Fort Sitkan",
+  "x": 455,
+  "y": 26,
+  "nation": 16,
+  "type": "T",
+  "src": "map"
+ }
+]
